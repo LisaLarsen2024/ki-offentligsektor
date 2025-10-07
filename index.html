@@ -3,14 +3,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="canonical" href="https://kiforoffentligsektor.no/"/>
 
-  <title>Kunstig intelligens for offentlig sektor – kartlegging, rapport & lederveiledning</title>
-  <meta name="description" content="Konsulentbistand for offentlig sektor: kartlegging og rapport om KI-muligheter, samt praktisk lederveiledning. Fokus på gevinster, kvalitet, personvern og etisk KI. Ikke juridisk rådgivning." />
+  <title>Kunstig intelligens i offentlig sektor – raske gevinster, trygt og målbart</title>
+  <meta name="description" content="Vi kartlegger hvor KI gir mest effekt i din virksomhet – med fokus på tjenestekvalitet, tidsbesparelse, personvern og ansvarlig bruk. Konsulentbistand, ikke juridisk rådgivning." />
   <meta name="keywords" content="kunstig intelligens, KI, offentlig sektor, effektivisering, gevinstrealisering, kartlegging, rapport, lederveiledning, personvern, informasjonssikkerhet, etisk KI" />
 
   <!-- Open Graph / Twitter -->
-  <meta property="og:title" content="Kunstig intelligens for offentlig sektor – kartlegging & lederveiledning" />
-  <meta property="og:description" content="Praktisk KI-bistand til offentlige virksomheter: mulighetskartlegging, rapport og lederveiledning. Trygt, ansvarlig og målrettet." />
+  <meta property="og:title" content="Kunstig intelligens i offentlig sektor – raske gevinster, trygt og målbart" />
+  <meta property="og:description" content="Kartlegging, rapport og lederveiledning – konkrete tiltak og dokumentert effekt. Personvern og ansvarlig bruk i front." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="nb_NO" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -29,7 +30,8 @@
             brand: { 50:'#eef9ff',100:'#d9f1ff',200:'#bfe6ff',300:'#8fd3ff',400:'#56bbff',500:'#1f9fff',600:'#0c7fdb',700:'#0a67b3',800:'#0a568f',900:'#0b476f' },
             ink: '#0b1020'
           },
-          boxShadow: { soft: '0 30px 80px -20px rgba(11,16,32,.25)' }
+          boxShadow: { soft: '0 30px 80px -20px rgba(11,16,32,.25)' },
+          maxWidth: { prose: '72ch' }
         }
       }
     }
@@ -37,228 +39,389 @@
   <style>
     html { scroll-behavior: smooth }
     .blob{filter:blur(40px);opacity:.35}
-    .glass{background:rgba(255,255,255,.6);backdrop-filter:blur(10px)}
+    .glass{background:rgba(255,255,255,.7);backdrop-filter:blur(10px)}
     .grid-auto-fit{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .focus-ring:focus{outline:2px solid #0c7fdb; outline-offset:2px}
   </style>
 
-  <!-- Structured data: service + FAQ -->
+  <!-- Structured data: Organization + Service -->
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
-    "@type":"ProfessionalService",
-    "name":"KI-rådgivning for offentlig sektor",
-    "description":"Konsulenttjenester: KI-kartlegging og rapportering, samt lederveiledning for trygg og effektiv innføring.",
+    "@type":"Organization",
+    "name":"KI for offentlig sektor",
+    "url":"https://kiforoffentligsektor.no/",
     "areaServed":"NO",
-    "serviceType":["Kunstig intelligens","Kartlegging og rapport","Lederveiledning","Gevinstrealisering","Personvern og etisk KI"]
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "availableLanguage": ["Norwegian","English"]
+    }
   }
   </script>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Service",
+    "serviceType":"KI-kartlegging og lederveiledning for offentlig sektor",
+    "provider": {"@type":"Organization","name":"KI for offentlig sektor"},
+    "areaServed":"NO",
+    "audience":{"@type":"Audience","audienceType":["Kommunedirektør/etat","IT/IKT-sikkerhet","Fagenheter/saksbehandlere"]}
+  }
+  </script>
+
+  <!-- FAQ -->
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
     "@type":"FAQPage",
     "mainEntity":[
-      {"@type":"Question","name":"Hva får vi ut av en KI-kartlegging?","acceptedAnswer":{"@type":"Answer","text":"En prioritert oversikt over prosesser der KI gir størst gevinst, estimert tidsbesparelse/kvalitetsgevinst, avhengigheter, risiko (personvern/sikkerhet) og anbefalt veikart med raske gevinster."}},
-      {"@type":"Question","name":"Tar dere juridisk ansvar?","acceptedAnswer":{"@type":"Answer","text":"Nei. Tjenestene er konsulentbistand og utgjør ikke juridisk rådgivning. Juridiske vurderinger gjøres av virksomheten selv eller deres juridiske rådgivere."}},
-      {"@type":"Question","name":"Hvordan ivaretas personvern og etikk?","acceptedAnswer":{"@type":"Answer","text":"Vi jobber risikobasert, anbefaler data-minimering, tilgangsstyring, logging og tydelige retningslinjer. Vi foreslår målbare prinsipper for ansvarlig bruk og følger gjeldende veiledere."}}
+      {"@type":"Question","name":"Hva får vi ut av en KI-kartlegging?","acceptedAnswer":{"@type":"Answer","text":"En prioritert oversikt over prosesser der KI gir størst effekt, estimert tidsbesparelse/kvalitetsgevinst, avhengigheter, risiko (personvern/sikkerhet), samt et veikart som starter med raske gevinster."}},
+      {"@type":"Question","name":"Tar dere juridisk ansvar?","acceptedAnswer":{"@type":"Answer","text":"Nei. Tjenestene er konsulentbistand og utgjør ikke juridisk rådgivning. Juridiske vurderinger gjøres av virksomheten eller deres juridiske rådgivere."}},
+      {"@type":"Question","name":"Hvordan ivaretas personvern og etikk?","acceptedAnswer":{"@type":"Answer","text":"Vi jobber risikobasert med dataminimering, tilgangsstyring, logging og kvalitetssikring, og vi tilpasser løsninger til virksomhetens krav og veiledere."}},
+      {"@type":"Question","name":"Hvordan forankrer dere arbeidet i nasjonale føringer?","acceptedAnswer":{"@type":"Answer","text":"Vi speiler funn fra IT i praksis og nasjonale veiledere, og prioriterer tiltak som styrker samordning, gjenbruk av fellesløsninger og målbar gevinstrealisering."}}
     ]
   }
   </script>
+
+  <!-- (Valgfritt) personvernvennlig analyseverktøy -->
+  <!-- <script defer data-domain="kiforoffentligsektor.no" src="https://plausible.io/js/script.js"></script> -->
 </head>
 <body class="bg-white text-slate-800">
+  <a href="#main" class="sr-only focus:not-sr-only focus-ring bg-white p-2 rounded-md m-2 inline-block">Hopp til innhold</a>
 
   <!-- Header -->
   <header class="sticky top-0 z-50 glass border-b border-slate-200">
     <div class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3">
+      <a href="#" class="flex items-center gap-3 focus-ring">
         <div class="w-9 h-9 rounded-xl bg-ink text-white grid place-items-center font-bold">KI</div>
         <span class="font-display font-semibold tracking-tight">KI for offentlig sektor</span>
       </a>
       <nav class="hidden md:flex items-center gap-6 text-sm">
-        <a href="#tjenester" class="hover:text-brand-700">Tjenester</a>
-        <a href="#prosess" class="hover:text-brand-700">Prosess</a>
-        <a href="#resultater" class="hover:text-brand-700">Resultater</a>
-        <a href="#fag" class="hover:text-brand-700">Trygg KI</a>
-        <a href="#kontakt" class="px-3 py-1.5 rounded-xl bg-ink text-white hover:bg-brand-700 shadow-soft">Kontakt</a>
+        <a href="#tjenester" class="hover:text-brand-700 focus-ring">Tjenester</a>
+        <a href="#personas" class="hover:text-brand-700 focus-ring">For hvem</a>
+        <a href="#case" class="hover:text-brand-700 focus-ring">Eksempler</a>
+        <a href="#funn" class="hover:text-brand-700 focus-ring">Funn 2025</a>
+        <a href="#prosess" class="hover:text-brand-700 focus-ring">Prosess</a>
+        <a href="#fag" class="hover:text-brand-700 focus-ring">Trygg KI</a>
+        <a href="#kontakt" class="px-3 py-1.5 rounded-xl bg-ink text-white hover:bg-brand-700 shadow-soft focus-ring">Få 30 min sparring</a>
       </nav>
-      <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-slate-100" aria-label="Meny">
-        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3.75 5.25h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Z" clip-rule="evenodd"/></svg>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-slate-100 focus-ring" aria-label="Meny" aria-expanded="false" aria-controls="mobileNav">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3.75 5.25h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Zm0 6h16.5v1.5H3.75v-1.5Z" clip-rule="evenodd"/></svg>
       </button>
     </div>
-    <div id="mobileNav" class="md:hidden hidden border-t border-slate-200">
+    <div id="mobileNav" class="md:hidden hidden border-t border-slate-200" role="navigation">
       <div class="px-4 py-3 space-y-2">
         <a href="#tjenester" class="block">Tjenester</a>
+        <a href="#personas" class="block">For hvem</a>
+        <a href="#case" class="block">Eksempler</a>
+        <a href="#funn" class="block">Funn 2025</a>
         <a href="#prosess" class="block">Prosess</a>
-        <a href="#resultater" class="block">Resultater</a>
         <a href="#fag" class="block">Trygg KI</a>
-        <a href="#kontakt" class="block">Kontakt</a>
+        <a href="#kontakt" class="block">Få 30 min sparring</a>
       </div>
     </div>
   </header>
 
-  <!-- Hero -->
-  <section class="relative overflow-hidden bg-gradient-to-br from-brand-50 via-white to-brand-100">
-    <div class="absolute -top-28 -right-24 w-96 h-96 rounded-full bg-brand-300 blob"></div>
-    <div class="absolute -bottom-32 -left-32 w-[34rem] h-[34rem] rounded-full bg-indigo-200 blob"></div>
+  <main id="main">
+    <!-- Hero -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-brand-50 via-white to-brand-100">
+      <div class="absolute -top-28 -right-24 w-96 h-96 rounded-full bg-brand-300 blob" aria-hidden="true"></div>
+      <div class="absolute -bottom-32 -left-32 w-[34rem] h-[34rem] rounded-full bg-indigo-200 blob" aria-hidden="true"></div>
 
-    <div class="mx-auto max-w-6xl px-4 pt-16 pb-14 md:pt-24 md:pb-20 grid md:grid-cols-2 gap-10 items-center">
-      <div>
-        <h1 class="font-display text-3xl md:text-5xl font-semibold tracking-tight leading-tight">
-          Kunstig intelligens for offentlig sektor –
-          <span class="text-ink">kartlegging & lederveiledning</span>
-        </h1>
-        <p class="mt-5 text-lg text-slate-700">
-          Vi hjelper deg å finne de tryggeste og mest lønnsomme KI-mulighetene – og å gjennomføre dem. Fokus på tjenestekvalitet, tidsbesparelser, personvern og ansvarlig bruk. <span class="font-medium">Konsulentbistand – ikke juridisk rådgivning.</span>
-        </p>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a href="#kontakt" class="px-5 py-3 rounded-xl bg-ink text-white hover:bg-brand-700 shadow-soft">Bestill kartleggingssamtale</a>
-          <a href="#tjenester" class="px-5 py-3 rounded-xl border border-slate-300 hover:bg-slate-50">Se tjenestene</a>
+      <div class="mx-auto max-w-6xl px-4 pt-16 pb-14 md:pt-24 md:pb-20 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="font-display text-3xl md:text-5xl font-semibold tracking-tight leading-tight">
+            Kartlegg <span class="text-ink">hvor KI gir mest effekt</span> – trygt, målbart og tilpasset offentlig sektor
+          </h1>
+          <p class="mt-5 text-lg text-slate-700 max-w-prose">
+            Vi identifiserer 1–2 <em>raske gevinster</em> i deres arbeidsprosesser og legger en plan for videre utrulling –
+            med personvern og ansvarlig bruk i front. <span class="font-medium">Konsulentbistand – ikke juridisk rådgivning.</span>
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#kontakt" class="px-5 py-3 rounded-xl bg-ink text-white hover:bg-brand-700 shadow-soft focus-ring">Få 30 min uforpliktende sparring</a>
+            <a href="#tjenester" class="px-5 py-3 rounded-xl border border-slate-300 hover:bg-slate-50 focus-ring">Se tjenestene</a>
+          </div>
+          <dl class="mt-6 grid grid-cols-2 gap-3 text-sm text-slate-600 max-w-lg">
+            <div><dt class="font-medium text-slate-900">Raske gevinster</dt><dd>prioritert innen 90 dager</dd></div>
+            <div><dt class="font-medium text-slate-900">Sikker bruk</dt><dd>personvern, tilgang og logging</dd></div>
+            <div><dt class="font-medium text-slate-900">Fellesløsninger i bruk</dt><dd>bevisst tilnærming i 80–90 %</dd></div>
+          </dl>
         </div>
-        <dl class="mt-6 grid grid-cols-2 gap-3 text-sm text-slate-600 max-w-lg">
-          <div><dt class="font-medium text-slate-900">Raske gevinster</dt><dd>prioriteres innen 90 dager</dd></div>
-          <div><dt class="font-medium text-slate-900">Sikker bruk</dt><dd>personvern & tilgangskontroll</dd></div>
-        </dl>
-      </div>
-      <div class="relative">
-        <div class="p-1 rounded-3xl bg-gradient-to-br from-brand-200 to-ink/30">
-          <div class="rounded-2xl bg-white p-6 shadow-soft">
-            <div class="rounded-xl bg-slate-50 p-6">
-              <p class="text-sm text-brand-700 font-semibold">Typiske funn fra kartlegging</p>
-              <ul class="mt-2 text-slate-700 text-sm space-y-2">
-                <li>• 20–40% tidsbesparelse i dokument- og saksarbeid</li>
-                <li>• Kvalitetshopp i svarbrev, notater og innsynsvurderinger</li>
-                <li>• Reduksjon i manuelt dobbeltarbeid og feilføringer</li>
-              </ul>
+        <div class="relative">
+          <div class="p-1 rounded-3xl bg-gradient-to-br from-brand-200 to-ink/30">
+            <div class="rounded-2xl bg-white p-6 shadow-soft">
+              <div class="rounded-xl bg-slate-50 p-6">
+                <p class="text-sm text-brand-700 font-semibold">Typiske funn fra kartlegging</p>
+                <ul class="mt-2 text-slate-700 text-sm space-y-2">
+                  <li>• 20–40% tidsbesparelse i dokument- og saksarbeid</li>
+                  <li>• Kvalitetshopp i svarbrev, notater og innsynsvurderinger</li>
+                  <li>• Reduksjon i dobbeltarbeid og feilføringer</li>
+                </ul>
+              </div>
+              <p class="text-xs text-slate-500 mt-3">Estimatene avhenger av datapratikk og prosessmodenhet.</p>
             </div>
-            <p class="text-xs text-slate-500 mt-3">Estimatene avhenger av datapratikk og prosessmodenhet.</p>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Tjenester -->
-  <section id="tjenester" class="py-18 md:py-24 bg-slate-50">
-    <div class="mx-auto max-w-6xl px-4">
-      <h2 class="text-2xl md:text-3xl font-semibold">Tjenester</h2>
-      <div class="mt-8 grid grid-auto-fit gap-6">
-        <article class="p-6 bg-white rounded-2xl border shadow-soft">
-          <span class="text-xs font-medium text-brand-700 uppercase">01</span>
-          <h3 class="mt-2 font-semibold text-lg">KI-kartlegging og rapport</h3>
-          <p class="mt-2 text-sm text-slate-700">Strukturert gjennomgang av arbeidsprosesser, dataflyt og risiko. Leverer prioriteringsliste, gevinstestimat, risikobilde og praktisk veikart med raske gevinster.</p>
-          <ul class="mt-3 text-sm text-slate-700 space-y-1">
-            <li>• Prosessintervjuer og data-/systemkart</li>
-            <li>• Anbefalt arkitektur og verktøyalternativer</li>
-            <li>• Personvern- og sikkerhetsvurderinger på overordnet nivå</li>
-          </ul>
-        </article>
-        <article class="p-6 bg-white rounded-2xl border shadow-soft">
-          <span class="text-xs font-medium text-brand-700 uppercase">02</span>
-          <h3 class="mt-2 font-semibold text-lg">Lederveiledning</h3>
-          <p class="mt-2 text-sm text-slate-700">Praktisk støtte til ledere for å forankre, prioritere og følge opp KI-tiltak. Fokus på mål, styringsinformasjon, opplæring og ansvarlig bruk.</p>
-          <ul class="mt-3 text-sm text-slate-700 space-y-1">
-            <li>• Mål/KPI-er (tidsbruk, kvalitet, servicegrad)</li>
-            <li>• Policy for ansvarlig KI og retningslinjer for bruk</li>
-            <li>• Plan for kompetanse, innføring og gevinstoppfølging</li>
-          </ul>
-        </article>
+    <!-- Tjenester -->
+    <section id="tjenester" class="py-18 md:py-24 bg-slate-50">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="text-2xl md:text-3xl font-semibold">Tjenester</h2>
+        <div class="mt-8 grid grid-auto-fit gap-6">
+          <article class="p-6 bg-white rounded-2xl border shadow-soft">
+            <span class="text-xs font-medium text-brand-700 uppercase">01</span>
+            <h3 class="mt-2 font-semibold text-lg">KI-kartlegging og rapport</h3>
+            <p class="mt-2 text-sm text-slate-700">Strukturert gjennomgang av arbeidsprosesser, dataflyt og risiko. Leverer prioriteringsliste, gevinstestimat, risikobilde og et praktisk veikart som starter med raske gevinster.</p>
+            <ul class="mt-3 text-sm text-slate-700 space-y-1">
+              <li>• Prosessintervjuer og data-/systemkart</li>
+              <li>• Anbefalt arkitektur og verktøyalternativer</li>
+              <li>• Overordnet personvern- og sikkerhetsvurdering</li>
+            </ul>
+          </article>
+          <article class="p-6 bg-white rounded-2xl border shadow-soft">
+            <span class="text-xs font-medium text-brand-700 uppercase">02</span>
+            <h3 class="mt-2 font-semibold text-lg">Lederveiledning</h3>
+            <p class="mt-2 text-sm text-slate-700">Praktisk støtte til ledere for å forankre, prioritere og følge opp KI-tiltak. Fokus på mål, styringsinformasjon, opplæring og ansvarlig bruk.</p>
+            <ul class="mt-3 text-sm text-slate-700 space-y-1">
+              <li>• Mål/KPI-er (tidsbruk, kvalitet, servicegrad)</li>
+              <li>• Policy for ansvarlig KI og retningslinjer</li>
+              <li>• Plan for kompetanse, innføring og gevinstoppfølging</li>
+            </ul>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Prosess -->
-  <section id="prosess" class="py-18 md:py-24">
-    <div class="mx-auto max-w-6xl px-4">
-      <h2 class="text-2xl md:text-3xl font-semibold">En enkel og trygg prosess</h2>
-      <div class="mt-8 grid md:grid-cols-5 gap-4">
-        <div class="p-5 border rounded-2xl"><p class="text-xs uppercase text-slate-500">Steg 1</p><h3 class="font-semibold">Avklare mål</h3><p class="text-sm text-slate-700 mt-1">Hvilke problemer skal løses – og hvordan måles det?</p></div>
-        <div class="p-5 border rounded-2xl"><p class="text-xs uppercase text-slate-500">Steg 2</p><h3 class="font-semibold">Kartlegge</h3><p class="text-sm text-slate-700 mt-1">Intervjuer, prosesskart, dataflyt, risiko og modenhet.</p></div>
-        <div class="p-5 border rounded-2xl"><p class="text-xs uppercase text-slate-500">Steg 3</p><h3 class="font-semibold">Vurdere gevinster</h3><p class="text-sm text-slate-700 mt-1">Estimat på tid/kvalitet, avhengigheter og kost.</p></div>
-        <div class="p-5 border rounded-2xl"><p class="text-xs uppercase text-slate-500">Steg 4</p><h3 class="font-semibold">Veikart</h3><p class="text-sm text-slate-700 mt-1">Raske gevinster → pilot → utrulling med opplæring.</p></div>
-        <div class="p-5 border rounded-2xl"><p class="text-xs uppercase text-slate-500">Steg 5</p><h3 class="font-semibold">Oppfølging</h3><p class="text-sm text-slate-700 mt-1">KPI-er, styringsinfo, ansvarlig bruk og forbedring.</p></div>
+    <!-- Personas / Målgrupper -->
+    <section id="personas" class="py-18 md:py-24">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="text-2xl md:text-3xl font-semibold">For hvem</h2>
+        <div class="mt-8 grid grid-auto-fit gap-6">
+          <!-- Leder/etat -->
+          <article class="p-6 rounded-2xl border shadow-soft bg-white">
+            <h3 class="font-semibold">Ledere / etatsnivå</h3>
+            <p class="mt-2 text-sm text-slate-700">Styringsinformasjon, risiko, gevinstlogg og prioritering.</p>
+            <ul class="mt-3 text-sm text-slate-700 space-y-1">
+              <li>• Beslutningsgrunnlag og veikart du kan forsvare i styrerommet</li>
+              <li>• KPI-er før/etter og gevinstlogg</li>
+              <li>• Forankring på tvers av fag og IT</li>
+            </ul>
+          </article>
+          <!-- IT/IKT -->
+          <article class="p-6 rounded-2xl border shadow-soft bg-white">
+            <h3 class="font-semibold">IT/IKT og sikkerhet</h3>
+            <p class="mt-2 text-sm text-slate-700">Arkitekturvalg, dataminimering, tilgangsstyring, logging.</p>
+            <ul class="mt-3 text-sm text-slate-700 space-y-1">
+              <li>• Klare krav til data, integrasjoner og sporbarhet</li>
+              <li>• Samspill med fellesløsninger og veiledere</li>
+              <li>• Plan for drift, opplæring og måling</li>
+            </ul>
+          </article>
+          <!-- Fag/saksbehandlere -->
+          <article class="p-6 rounded-2xl border shadow-soft bg-white">
+            <h3 class="font-semibold">Fag og saksbehandlere</h3>
+            <p class="mt-2 text-sm text-slate-700">Konkrete arbeidsflyter, maler og kvalitet i brev/notater.</p>
+            <ul class="mt-3 text-sm text-slate-700 space-y-1">
+              <li>• Mindre dobbeltarbeid – bedre språk</li>
+              <li>• Maler, sjekklister og opplæring</li>
+              <li>• Kvalitetssikring og trygg praksis</li>
+            </ul>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Resultater (overbevisning uten buzzwords) -->
-  <section id="resultater" class="py-18 md:py-24 bg-slate-50">
-    <div class="mx-auto max-w-6xl px-4">
-      <h2 class="text-2xl md:text-3xl font-semibold">Hva dere kan forvente</h2>
-      <div class="mt-8 grid grid-auto-fit gap-6">
-        <article class="p-6 bg-white rounded-2xl border">
-          <h3 class="font-semibold">Tryggere beslutninger</h3>
-          <p class="mt-2 text-sm text-slate-700">Sporbar dokumentasjon fra mål til tiltak. Klart risikobilde og ansvarslinjer. Lett å forklare – også for innsyn.</p>
-        </article>
-        <article class="p-6 bg-white rounded-2xl border">
-          <h3 class="font-semibold">Målbar effekt</h3>
-          <p class="mt-2 text-sm text-slate-700">Tidsbruk, kvalitet og servicegrad måles før/etter. Gevinstlogg og enkel styringsinformasjon for ledelsen.</p>
-        </article>
-        <article class="p-6 bg-white rounded-2xl border">
-          <h3 class="font-semibold">Bedre tjenester</h3>
-          <p class="mt-2 text-sm text-slate-700">Mer tid til brukeroppgaver – mindre manuelt dobbeltarbeid. Bedre språk, færre feil, raskere saksflyt.</p>
-        </article>
+    <!-- Mikro-caser -->
+    <section id="case" class="py-18 md:py-24 bg-slate-50">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="text-2xl md:text-3xl font-semibold">Eksempler på tiltak</h2>
+        <div class="mt-8 grid grid-auto-fit gap-6">
+          <article class="p-6 bg-white rounded-2xl border">
+            <h3 class="font-semibold">Innsynsbegjæringer</h3>
+            <p class="mt-2 text-sm text-slate-700">Automatisk foresortering og forslag til sladding. Resultat: lavere behandlingstid, færre feil, bedre dokumentasjon for innsyn.</p>
+          </article>
+          <article class="p-6 bg-white rounded-2xl border">
+            <h3 class="font-semibold">Svarbrev og notater</h3>
+            <p class="mt-2 text-sm text-slate-700">Klarspråk-maler og kvalitetssjekk. Resultat: jevnere kvalitet og mindre omarbeiding.</p>
+          </article>
+          <article class="p-6 bg-white rounded-2xl border">
+            <h3 class="font-semibold">Byggesak / plan</h3>
+            <p class="mt-2 text-sm text-slate-700">Oppsummering av innkomne uttalelser og sjekklister mot planverk. Resultat: bedre sporbarhet og raskere saksflyt.</p>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Trygg KI / faglig grunnlag -->
-  <section id="fag" class="py-18 md:py-24">
-    <div class="mx-auto max-w-6xl px-4">
-      <h2 class="text-2xl md:text-3xl font-semibold">Trygg og ansvarlig bruk av KI</h2>
-      <div class="mt-6 grid md:grid-cols-2 gap-6">
-        <article class="p-6 rounded-2xl border">
-          <h3 class="font-semibold">Prinsipper i praksis</h3>
-          <ul class="mt-2 text-sm text-slate-700 space-y-2">
-            <li>Data-minimering, tilgangsstyring, logging og kvalitetssikring</li>
-            <li>Klare retningslinjer for bruk og dokumentasjon</li>
-            <li>Tilpasning til virksomhetens sikkerhet og personvernkrav</li>
-          </ul>
-        </article>
-        <article class="p-6 rounded-2xl border">
-          <h3 class="font-semibold">Klart ansvar</h3>
-          <p class="mt-2 text-sm text-slate-700"><strong>Tjenesten er konsulentbistand og utgjør ikke juridisk rådgivning.</strong> Juridiske vurderinger gjøres av virksomheten selv eller deres juridiske rådgivere.</p>
-        </article>
+    <!-- Funn fra IT i praksis 2025 -->
+    <section id="funn" class="py-18 md:py-24">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="text-2xl md:text-3xl font-semibold">Funn fra IT i praksis 2025</h2>
+        <p class="mt-3 text-slate-700 max-w-prose">
+          Vi forankrer anbefalingene i dokumenterte trender fra norsk offentlig sektor. Under er noen
+          sentrale datapunkter fra Rambølls <em>IT i praksis 2025</em> som vi tar hensyn til i kartlegging, prioritering og veikart.
+        </p>
+
+        <div class="mt-8 grid grid-auto-fit gap-6">
+          <article class="p-6 bg-white rounded-2xl border shadow-soft">
+            <h3 class="font-semibold">KI brukes mest til administrative oppgaver</h3>
+            <p class="mt-2 text-sm text-slate-700">
+              Bruken er foreløpig størst i administrative prosesser – beslutningsstøtte i styring er mindre utbredt.
+            </p>
+            <ul class="mt-3 text-sm text-slate-700 space-y-1">
+              <li>• Stat: Administrative oppgaver <strong>49 %</strong>, beslutningsstøtte <strong>30 %</strong></li>
+              <li>• Kommune: Administrative oppgaver <strong>61 %</strong>, beslutningsstøtte <strong>17 %</strong></li>
+            </ul>
+          </article>
+
+          <article class="p-6 bg-white rounded-2xl border shadow-soft">
+            <h3 class="font-semibold">Bred støtte for sterkere styring og samordning</h3>
+            <p class="mt-2 text-sm text-slate-700">
+              Mange virksomheter etterlyser tydeligere nasjonal styring for å hente ut gevinster.
+            </p>
+            <ul class="mt-3 text-sm text-slate-700 space-y-1">
+              <li>• Helt enig/enig i behovet for sterkere sentral styring: Stat <strong>75 %</strong>, Kommune <strong>95 %</strong></li>
+            </ul>
+          </article>
+
+          <article class="p-6 bg-white rounded-2xl border shadow-soft">
+            <h3 class="font-semibold">Veiledere brukes – samordningseffekten er mer uklar</h3>
+            <p class="mt-2 text-sm text-slate-700">
+              Veiledere/standarder brukes ofte, men gir ikke alltid opplevd samordning på tvers.
+            </p>
+            <ul class="mt-3 text-sm text-slate-700 space-y-1">
+              <li>• Opplever at veiledning fra Digdir gir mer samordnet digitalisering: Stat <strong>50 %</strong>, Kommune <strong>54 %</strong></li>
+            </ul>
+          </article>
+
+          <article class="p-6 bg-white rounded-2xl border shadow-soft">
+            <h3 class="font-semibold">Fellesløsninger er nyttige – men dekker ikke alt</h3>
+            <p class="mt-2 text-sm text-slate-700">
+              Fellesløsninger reduserer dobbeltarbeid og øker kvalitet, men flere etterlyser videreutvikling.
+            </p>
+            <ul class="mt-3 text-sm text-slate-700 space-y-1">
+              <li>• Bidrar til bedre løsninger: Stat <strong>78 %</strong>, Kommune <strong>93 %</strong></li>
+              <li>• Dagens fellesløsninger dekker behovene: Stat <strong>33 %</strong>, Kommune <strong>29 %</strong></li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="mt-6 text-sm text-slate-600">
+          Kilde: Rambøll <a href="https://www.ramboll.com/no-no/it-i-praksis-2025" class="underline hover:text-brand-700">IT i praksis 2025</a>.
+        </p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Kontakt -->
-  <section id="kontakt" class="py-18 md:py-24 bg-white">
-    <div class="mx-auto max-w-6xl px-4">
-      <h2 class="text-2xl md:text-3xl font-semibold">La oss starte med en kartleggingssamtale</h2>
-      <p class="mt-2 text-slate-700">Fyll ut skjemaet, så foreslår vi tidspunkt og sender en enkel agenda.</p>
+    <!-- Prosess -->
+    <section id="prosess" class="py-18 md:py-24">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="text-2xl md:text-3xl font-semibold">En enkel og trygg prosess</h2>
+        <div class="mt-8 grid md:grid-cols-5 gap-4">
+          <div class="p-5 border rounded-2xl bg-white"><p class="text-xs uppercase text-slate-500">Steg 1</p><h3 class="font-semibold">Avklare mål</h3><p class="text-sm text-slate-700 mt-1">Hvilke problemer skal løses – og hvordan måles det?</p></div>
+          <div class="p-5 border rounded-2xl bg-white"><p class="text-xs uppercase text-slate-500">Steg 2</p><h3 class="font-semibold">Kartlegge</h3><p class="text-sm text-slate-700 mt-1">Intervjuer, prosesskart, dataflyt, risiko og modenhet.</p></div>
+          <div class="p-5 border rounded-2xl bg-white"><p class="text-xs uppercase text-slate-500">Steg 3</p><h3 class="font-semibold">Vurdere gevinster</h3><p class="text-sm text-slate-700 mt-1">Estimat på tid/kvalitet, avhengigheter og kost.</p></div>
+          <div class="p-5 border rounded-2xl bg-white"><p class="text-xs uppercase text-slate-500">Steg 4</p><h3 class="font-semibold">Veikart</h3><p class="text-sm text-slate-700 mt-1">Raske gevinster → pilot → utrulling med opplæring.</p></div>
+          <div class="p-5 border rounded-2xl bg-white"><p class="text-xs uppercase text-slate-500">Steg 5</p><h3 class="font-semibold">Oppfølging</h3><p class="text-sm text-slate-700 mt-1">KPI-er, styringsinfo, ansvarlig bruk og forbedring.</p></div>
+        </div>
+      </div>
+    </section>
 
-      <form name="kontakt" class="mt-6 grid md:grid-cols-2 gap-6"
-            method="POST" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="kontakt" />
-        <div class="hidden"><label>Ikke fyll ut: <input name="bot-field" /></label></div>
+    <!-- Resultater -->
+    <section id="resultater" class="py-18 md:py-24 bg-slate-50">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="text-2xl md:text-3xl font-semibold">Hva dere kan forvente</h2>
+        <div class="mt-8 grid grid-auto-fit gap-6">
+          <article class="p-6 bg-white rounded-2xl border">
+            <h3 class="font-semibold">Tryggere beslutninger</h3>
+            <p class="mt-2 text-sm text-slate-700">Sporbar dokumentasjon fra mål til tiltak. Klart risikobilde og ansvarslinjer – også for innsyn.</p>
+          </article>
+          <article class="p-6 bg-white rounded-2xl border">
+            <h3 class="font-semibold">Målbar effekt</h3>
+            <p class="mt-2 text-sm text-slate-700">Tidsbruk, kvalitet og servicegrad måles før/etter. Gevinstlogg og enkel styringsinformasjon for ledelsen.</p>
+          </article>
+          <article class="p-6 bg-white rounded-2xl border">
+            <h3 class="font-semibold">Bedre tjenester</h3>
+            <p class="mt-2 text-sm text-slate-700">Mer tid til brukeroppgaver – mindre manuelt dobbeltarbeid. Bedre språk, færre feil, raskere saksflyt.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <div class="space-y-2">
-          <label class="text-sm font-medium" for="name">Navn</label>
-          <input id="name" name="name" type="text" required class="w-full rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500" />
+    <!-- Trygg KI / faglig grunnlag -->
+    <section id="fag" class="py-18 md:py-24">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="text-2xl md:text-3xl font-semibold">Trygg og ansvarlig bruk av KI</h2>
+        <div class="mt-6 grid md:grid-cols-2 gap-6">
+          <article class="p-6 rounded-2xl border bg-white">
+            <h3 class="font-semibold">Prinsipper i praksis</h3>
+            <ul class="mt-2 text-sm text-slate-700 space-y-2">
+              <li>Data-minimering, tilgangsstyring, logging og kvalitetssikring</li>
+              <li>Klare retningslinjer for bruk og dokumentasjon</li>
+              <li>Tilpasning til virksomhetens sikkerhet og personvernkrav</li>
+            </ul>
+          </article>
+          <article class="p-6 rounded-2xl border bg-white">
+            <h3 class="font-semibold">Klart ansvar</h3>
+            <p class="mt-2 text-sm text-slate-700"><strong>Tjenesten er konsulentbistand og utgjør ikke juridisk rådgivning.</strong> Juridiske vurderinger gjøres av virksomheten selv eller deres juridiske rådgivere.</p>
+          </article>
         </div>
-        <div class="space-y-2">
-          <label class="text-sm font-medium" for="org">Virksomhet</label>
-          <input id="org" name="org" type="text" required class="w-full rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500" />
-        </div>
-        <div class="space-y-2 md:col-span-2">
-          <label class="text-sm font-medium" for="email">E-post</label>
-          <input id="email" name="email" type="email" required class="w-full rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500" />
-        </div>
-        <div class="space-y-2 md:col-span-2">
-          <label class="text-sm font-medium" for="message">Hva vil dere effektivisere?</label>
-          <textarea id="message" name="message" rows="5" required class="w-full rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500" placeholder="Kort om prosessene, volum, eventuelle systemer og data"></textarea>
-        </div>
-        <div class="md:col-span-2 flex items-start gap-3">
-          <input id="consent" name="consent" type="checkbox" required class="mt-1 w-4 h-4" />
-          <label for="consent" class="text-sm text-slate-700">Jeg samtykker til at opplysningene brukes til å besvare henvendelsen. <span class="font-medium">Tjenesten er konsulentbistand og utgjør ikke juridisk rådgivning.</span></label>
-        </div>
-        <div class="md:col-span-2">
-          <button type="submit" class="px-5 py-3 rounded-xl bg-ink text-white hover:bg-brand-700">Send forespørsel</button>
-          <p class="mt-3 text-sm text-slate-600">Du får en bekreftelse i Netlify Forms. Vi tar kontakt innen 1–2 virkedager.</p>
-        </div>
-      </form>
-    </div>
-  </section>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section id="kontakt" class="py-18 md:py-24 bg-white">
+      <div class="mx-auto max-w-6xl px-4">
+        <h2 class="text-2xl md:text-3xl font-semibold">La oss starte med en kartleggingssamtale</h2>
+        <p class="mt-2 text-slate-700 max-w-prose">Fyll ut skjemaet, så foreslår vi tidspunkt og sender en enkel agenda.</p>
+
+        <!-- Netlify form (statisk, med honeypot korrekt skjult) -->
+        <form name="kartleggingssamtale" class="mt-6 grid md:grid-cols-2 gap-6"
+              method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="kartleggingssamtale" />
+          <p class="sr-only" aria-hidden="true">
+            <label>Ikke fyll ut: <input name="bot-field"></label>
+          </p>
+
+          <div class="space-y-2">
+            <label class="text-sm font-medium" for="name">Navn</label>
+            <input id="name" name="name" type="text" required class="w-full rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500" autocomplete="name"/>
+          </div>
+          <div class="space-y-2">
+            <label class="text-sm font-medium" for="org">Virksomhet</label>
+            <input id="org" name="org" type="text" required class="w-full rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500" autocomplete="organization"/>
+          </div>
+          <div class="space-y-2 md:col-span-2">
+            <label class="text-sm font-medium" for="email">E-post</label>
+            <input id="email" name="email" type="email" required class="w-full rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500" autocomplete="email"/>
+          </div>
+          <div class="space-y-2 md:col-span-2">
+            <label class="text-sm font-medium" for="message">Hva vil dere effektivisere?</label>
+            <textarea id="message" name="message" rows="5" required class="w-full rounded-xl border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-500" placeholder="Kort om prosessene, volum, eventuelle systemer og data"></textarea>
+          </div>
+          <div class="md:col-span-2 flex items-start gap-3">
+            <input id="consent" name="consent" type="checkbox" required class="mt-1 w-4 h-4" />
+            <label for="consent" class="text-sm text-slate-700">Jeg samtykker til at opplysningene brukes til å besvare henvendelsen. <span class="font-medium">Tjenesten er konsulentbistand og utgjør ikke juridisk rådgivning.</span></label>
+          </div>
+          <div class="md:col-span-2">
+            <button type="submit" class="px-5 py-3 rounded-xl bg-ink text-white hover:bg-brand-700 shadow-soft">Send forespørsel</button>
+            <p class="mt-3 text-sm text-slate-600">Du får bekreftelse via Netlify Forms. Vi tar kontakt innen 1–2 virkedager.</p>
+          </div>
+        </form>
+
+        <!-- (Valgfri) skjult blueprint av skjemaet for Netlify-detect i SPA-bygd (her er siden statisk, men lar stå) -->
+        <form name="kartleggingssamtale" data-netlify="true" hidden aria-hidden="true">
+          <input type="text" name="name"/>
+          <input type="text" name="org"/>
+          <input type="email" name="email"/>
+          <textarea name="message"></textarea>
+        </form>
+      </div>
+    </section>
+  </main>
 
   <!-- Footer -->
   <footer class="border-t border-slate-200 py-10">
@@ -269,10 +432,18 @@
   </footer>
 
   <script>
+    // år
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobilmeny
     const menuBtn = document.getElementById('menuBtn');
     const mobileNav = document.getElementById('mobileNav');
-    menuBtn?.addEventListener('click', ()=> mobileNav.classList.toggle('hidden'));
+    menuBtn?.addEventListener('click', ()=>{
+      const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+      menuBtn.setAttribute('aria-expanded', String(!expanded));
+      mobileNav.classList.toggle('hidden');
+    });
   </script>
 </body>
 </html>
+
